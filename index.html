@@ -1,1037 +1,602 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8" />
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
   <title>Game Over for High Blood Sugar — BCG-35</title>
 
-<!-- Meta Pixel Code -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,400;0,500;0,700;1,400&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 
-<script>
-
-!function(f,b,e,v,n,t,s)
-
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-
-n.queue=[];t=b.createElement(e);t.async=!0;
-
-t.src=v;s=b.getElementsByTagName(e)[0];
-
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-
-'https://connect.facebook.net/en_US/fbevents.js');
-
-fbq('init', '2018675922055877');
-
-fbq('track', 'PageView');
-
-</script>
-
-<noscript><img height="1" width="1" style="display:none"
-
-src="https://www.facebook.com/tr?id=2018675922055877&ev=PageView&noscript=1"
-
-/></noscript>
-
-<!-- End Meta Pixel Code -->
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '2018675922055877');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=2018675922055877&ev=PageView&noscript=1"
+  /></noscript>
+  <!-- End Meta Pixel Code -->
 
   <style>
-
+    html { scroll-behavior: smooth; }
     @keyframes floatY {0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-
+    @keyframes scrollText { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
     @media (min-width:900px){
-
       .only-desktop{display:flex!important;}
-
       .only-mobile{display:none!important;}
-
     }
-
     @media (prefers-reduced-motion:reduce){
-
       .only-desktop div[style*="animation"],
-
       .only-mobile div[style*="animation"]{animation:none!important;}
-
     }
-
   </style>
-
- 
-
-  <!-- MOVING NOTICE (topmost) -->
-
-  <div style="background:#fff7de; border-bottom:1px solid #f0e2b6; padding:0; overflow:hidden;">
-
-    <marquee behavior="scroll" direction="left" scrollamount="7" style="
-
-      padding:10px 0; font-size:14px; font-weight:700; color:#0D3B66;
-
-    ">
-
-      Pay only on delivery. 🚚 Enjoy free delivery. ✅ Get a full refund if you're not satisfied with the results.
-
-    </marquee>
-
-  </div>
-
- 
-
 </head>
-
- 
 
 <body style="margin:0;font-family:'Roboto',Arial,sans-serif;background:#fff;">
 
- 
+  <!-- MOVING NOTICE (topmost) -->
+  <div style="background:#fff7de; border-bottom:1px solid #f0e2b6; padding:0; overflow:hidden;">
+    <marquee behavior="scroll" direction="left" scrollamount="7" style="
+      padding:10px 0; font-size:14px; font-weight:700; color:#0D3B66;
+    ">
+      Pay only on delivery. 🚚 Enjoy free delivery. ✅ Get a full refund if you're not satisfied with the results.
+    </marquee>
+  </div>
 
   <!-- ================= HERO SECTION ================= -->
-
   <section style="
-
     position:relative;
-
     background:#191970;
-
     color:#FFF;padding:80px 20px 90px 20px;
-
     overflow:hidden;
-
   ">
-
     <!-- soft glows -->
-
     <div style="position:absolute;inset:0;pointer-events:none;">
-
       <div style="position:absolute;left:-12%;top:-18%;width:55%;height:140%;
-
         background:radial-gradient(58% 58% at 0% 50%,rgba(30,96,145,.35),transparent 60%);
-
         filter:blur(8px);"></div>
-
       <div style="position:absolute;right:-12%;bottom:-22%;width:55%;height:140%;
-
         background:radial-gradient(58% 58% at 100% 50%,rgba(46,125,50,.30),transparent 60%);
-
         filter:blur(8px);"></div>
-
     </div>
 
- 
-
     <img decoding="async" src="img/gameover.png" alt="" style="
-
       position:absolute; top:8%; left:-5%;
-
       width:50vw; max-width:700px; opacity:.05;
-
       transform:rotate(-2deg); filter:grayscale(100%);
-
       pointer-events:none; user-select:none;">
-
     <img decoding="async" src="img/gameover.png" alt="" style="
-
       position:absolute; top:40%; right:-10%;
-
       width:60vw; max-width:800px; opacity:.06;
-
       transform:rotate(2deg); filter:grayscale(100%);
-
       pointer-events:none; user-select:none;">
-
- 
 
     <div style="max-width:1200px;margin:0 auto;">
 
- 
-
       <!-- DESKTOP LAYOUT -->
-
       <div class="only-desktop" style="display:none;align-items:center;gap:60px;">
-
         <div style="flex:1;min-width:380px;">
-
           <h1 style="margin:0 0 20px 0;font-size:42px;line-height:1.15;
-
                      font-weight:900;text-align:center;color:#FFFFFF;">
-
-REVERSE High Blood Sugar And Boost Insulin Function Naturally... without Strict Diets, And Difficult Exercises.
-
+            REVERSE High Blood Sugar And Boost Insulin Function Naturally... without Strict Diets, And Difficult Exercises.
           </h1>
-
           <p style="margin:0 auto 20px auto;font-size:18px;line-height:1.55;
-
                     opacity:.96;font-weight:600;max-width:640px;text-align:center;color:#FFFFFF;">
-
             This is not another "manage-it-for-life" tablet.<br>
-
             It is a herbal breakthrough already trusted by thousands of Nigerians who were tired of living in fear of their next reading.
-
           </p>
-
           <p style="margin:0 auto 30px auto;font-size:16px;line-height:1.7;
-
                     max-width:640px;text-align:center;color:#FFFFFF;">
-
             Every morning, good people check their sugar with shaking hands —<br>
-
             "Will today be a bad reading?"<br>
-
             "Am I close to losing my eyesight, my kidney, my leg?"<br><br>
-
             If you have ever felt that fear, this message is for you.<br>
-
             Because for the first time, there is real support that lasts.
-
           </p>
-
- 
 
           <div style="margin-top:25px;display:flex;flex-direction:column;
-
                       gap:10px;font-size:15px;line-height:1.5;font-weight:600;text-align:center;color:#FFFFFF;">
-
             <div>🛡️ NAFDAC Approved | 100% Natural | No Side Effects</div>
-
             <div>📈 Trusted by 20,000+ Nigerians Nationwide</div>
-
             <div>🚚 Free Delivery + Pay on Delivery Across Nigeria</div>
-
           </div>
-
         </div>
-
- 
 
         <div style="flex:1;min-width:320px;display:flex;justify-content:center;">
-
           <div style="background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(0,0,0,.06));
-
                       border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:20px;
-
                       box-shadow:0 10px 30px rgba(0,0,0,.25);
-
                       transform:translateZ(0);animation:floatY 6s ease-in-out infinite;">
-
             <img fetchpriority="high" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-4.07.28-PM.jpeg" alt="BCG-35"
-
                  width="720" height="480" decoding="async"
-
                  style="width:420px;max-width:100%;height:auto;display:block;">
-
           </div>
-
         </div>
-
       </div>
-
- 
 
       <!-- MOBILE LAYOUT -->
-
       <div class="only-mobile" style="display:block;">
-
         <h1 style="margin:0 0 18px 0;font-size:30px;line-height:1.2;
-
                    font-weight:900;text-align:center;color:#FFFFFF;">
-
           REVERSE High Blood Sugar And Boost Insulin Function Naturally... without Strict Diets, And Difficult Exercises
-
- 
-
         </h1>
-
         <p style="margin:0 0 18px 0;font-size:16px;line-height:1.6;
-
                   opacity:.96;font-weight:700;text-align:center;color:#FFFFFF;">
-
           This is not another capsule that only manages diabetes.
-
           It is a herbal breakthrough already trusted by thousands of Nigerians who were tired of living in fear of complication and death.
-
         </p>
-
- 
 
         <div style="margin:20px 0;display:flex;justify-content:center;
-
                     background:linear-gradient(180deg,rgba(255,255,255,.10),rgba(0,0,0,.06));
-
                     border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:16px;
-
                     box-shadow:0 10px 28px rgba(0,0,0,.25);
-
                     transform:translateZ(0);animation:floatY 6s ease-in-out infinite;">
-
           <img loading="lazy" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-06-at-4.07.28-PM.jpeg" alt="BCG-35"
-
                width="720" height="480" decoding="async"
-
                style="width:100%;max-width:520px;height:auto;display:block;">
-
         </div>
-
- 
 
         <p style="margin:0 0 20px 0;font-size:15px;line-height:1.75;text-align:center;color:#FFFFFF;">
-
           Every morning, good people check their sugar with shaking hands —<br>
-
           "Will today be a bad reading?"<br>
-
           "Am I close to losing my eyesight, my kidney, my leg?"<br><br>
-
           If you have ever felt that fear, this message is for you.<br>
-
           Because for the first time, there is real support that lasts.
-
         </p>
-
- 
 
         <div style="margin-top:10px;text-align:center;font-size:14px;
-
                     line-height:1.6;font-weight:600;color:#FFFFFF;">
-
           <div>🛡️ NAFDAC Approved | 100% Natural</div>
-
           <div>📈 Trusted by 20,000+ Nigerians Nationwide</div>
-
           <div>🚚 Free Delivery + Pay on Delivery Across Nigeria</div>
-
         </div>
-
       </div>
-
     </div>
-
   </section>
 
- 
-
-  <!-- CTA Button -->
-
+  <!-- CTA Button (scrolls to packages first) -->
   <div style="text-align:center; margin-top:30px;">
-
-    <button onclick="toggleOrderForm()" style="
-
+    <button type="button" onclick="goToPackages()" style="
     background:linear-gradient(90deg,#0D3B66,#0B2447);
-
     color:#fff;font-size:18px;font-weight:700;padding:16px 34px;border:none;
-
     border-radius:50px;cursor:pointer;transition:all .3s ease;
-
     box-shadow:0 6px 18px rgba(0,0,0,0.15);
-
     " onmouseover="this.style.transform='scale(1.04)';" onmouseout="this.style.transform='scale(1)';">
-
       🛒 Order Now – Pay on Delivery
-
     </button>
-
   </div>
-
- 
-
- 
 
   <!-- ============ order-form (hidden slide-in) ========== -->
-
   <div id="order-form" style="
-
   position:fixed;top:0;right:-100%;width:450px;max-width:100%;height:100%;
-
   background:#fff;box-shadow:-6px 0 20px rgba(0,0,0,0.25);z-index:9999;
-
   transition:right .5s ease;overflow-y:auto;font-family:'Roboto', Arial, sans-serif;
-
   ">
-
     <div style="padding:10px 16px; background:#0D3B66; color:#fff; font-weight:700;">
-
       <div style="text-align:right;">
-
-        <button onclick="toggleOrderForm()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;">✕</button>
-
+        <button type="button" onclick="toggleOrderForm()" style="background:none;border:none;color:#fff;font-size:22px;cursor:pointer;">✕</button>
       </div>
-
       <div style="overflow:hidden; white-space:nowrap; padding-bottom:8px;">
-
         <div style="display:inline-block;animation:scrollText 18s linear infinite;font-size:13px;font-weight:600;color:#fff;">
-
           🚚 Pay only on delivery &nbsp;•&nbsp; Free delivery anywhere in Nigeria &nbsp;•&nbsp; Full refund if you're not satisfied &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
           🚚 Pay only on delivery &nbsp;•&nbsp; Free delivery anywhere in Nigeria &nbsp;•&nbsp; Full refund if you're not satisfied &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-
         </div>
-
       </div>
-
     </div>
-
- 
-
-    <style>
-
-      @keyframes scrollText { 0%{transform:translateX(0);} 100%{transform:translateX(-50%);} }
-
-    </style>
-
- 
 
     <div style="padding:18px 20px 10px 20px; font-size:17px; line-height:1.6; color:#333;">
-
       <p style="margin:0 0 4px 0; font-weight:700; color:#000; font-size:22px; text-align:center;">PLACE YOUR ORDER HERE</p>
-
+      <div id="selected-package-banner" style="display:none;margin:8px 0 12px 0;padding:10px 12px;background:#e8f5e9;border:1px solid #2E7D32;border-radius:8px;color:#1b5e20;font-size:15px;font-weight:700;text-align:center;"></div>
       <p style="margin:0 0 8px 0; font-weight:700; color:#0D3B66; font-size:19px; text-align:center;">Please ONLY Order BCG-35 If:</p>
-
       <ul style="margin:0; padding-left:20px;">
-
         <li>You're ready to receive the product within <strong>1–3 working days</strong></li>
-
         <li>You understand that <strong style="color:#0D3B66;">constant thirst, tiredness, and slow-healing wounds</strong> are warning signs — and you want to take them seriously</li>
-
         <li>You're committed to eliminating this wicked disease, not just for one week</li>
-
         <li>You're financially prepared (<strong style="color:#2E7D32;">delivery cost is already covered for you</strong>)</li>
-
         <li>You'll answer unknown calls when our agent reaches out to confirm your order</li>
-
       </ul>
-
     </div>
 
-          <iframe id="yannis-frame-019e4a47-0312-7561-b979-74089ca1bc3e" src="https://form.hqyannis.com/iframe/019e4a47-0312-7561-b979-74089ca1bc3e" width="100%" height="600" frameBorder="0" scrolling="no" style="border:0;width:100%"></iframe>
-
-<script>(function(){var f=document.getElementById("yannis-frame-019e4a47-0312-7561-b979-74089ca1bc3e");window.addEventListener("message",function(e){if(f&&e.data&&e.data.type==="yannis-form-resize"&&typeof e.data.height==="number"){f.style.height=e.data.height+"px";}});})();</script>
-
- 
-
-  </script>
-
-</div
-
- 
-
- 
-
-   
-
- 
-
- 
+    <iframe id="yannis-frame-019e4a47-0312-7561-b979-74089ca1bc3e" src="https://form.hqyannis.com/iframe/019e4a47-0312-7561-b979-74089ca1bc3e" width="100%" height="600" frameBorder="0" scrolling="no" style="border:0;width:100%"></iframe>
+    <script>(function(){var f=document.getElementById("yannis-frame-019e4a47-0312-7561-b979-74089ca1bc3e");window.addEventListener("message",function(e){if(f&&e.data&&e.data.type==="yannis-form-resize"&&typeof e.data.height==="number"){f.style.height=e.data.height+"px";}});})();</script>
+  </div>
 
   <!-- ===== CONTINUATION SECTION (white background + video + CTA) ===== -->
-
   <section style="background:#ffffff; color:#333; padding:56px 20px;">
-
     <div style="max-width:1000px; margin:0 auto;">
-
-<style>
-
-  .video-card {
-
-    /* full-bleed: escapes any parent container */
-
-    width: 100vw !important;
-
-    max-width: none !important;
-
-    position: relative;
-
-    left: 50%;
-
-    margin-left: -50vw !important;
-
-    margin-right: 0 !important;
-
- 
-
-    aspect-ratio: 1 / 1;
-
-    overflow: hidden;
-
-    background: #000;
-
-    cursor: pointer;
-
-    box-sizing: border-box;
-
-  }
-
- 
-
-  .video-card video {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;
-
-    display: block;
-
-  }
-
- 
-
-  .video-overlay {
-
-    position: absolute;
-
-    inset: 0;
-
-    display: flex;
-
-    flex-direction: column;
-
-    align-items: center;
-
-    justify-content: center;
-
-    gap: 22px;
-
-    background: linear-gradient(to bottom, rgba(0,0,0,.25), rgba(0,0,0,.6));
-
-    transition: opacity .3s ease, visibility .3s ease;
-
-  }
-
-  .video-overlay.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
-
- 
-
-  .play-btn {
-
-    position: relative;
-
-    width: 92px; height: 92px;
-
-    border: 0; border-radius: 50%;
-
-    background: #ff2d2d; color: #fff;
-
-    display: flex; align-items: center; justify-content: center;
-
-    padding-left: 6px;
-
-    cursor: pointer;
-
-    box-shadow: 0 8px 24px rgba(255,45,45,.5);
-
-  }
-
-  .play-btn::before, .play-btn::after {
-
-    content: "";
-
-    position: absolute; inset: 0;
-
-    border-radius: 50%;
-
-    border: 3px solid rgba(255,45,45,.7);
-
-    animation: pulse 2s ease-out infinite;
-
-  }
-
-  .play-btn::after { animation-delay: 1s; }
-
-  @keyframes pulse {
-
-    0%   { transform: scale(1);   opacity: .9; }
-
-    100% { transform: scale(1.9); opacity: 0; }
-
-  }
-
- 
-
-  .watch-cta {
-
-    background: #fff; color: #111;
-
-    font: 700 16px/1 system-ui, Arial, sans-serif;
-
-    text-transform: uppercase;
-
-    padding: 14px 26px;
-
-    border-radius: 999px;
-
-    animation: bob 1.8s ease-in-out infinite;
-
-  }
-
-  @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
-
-</style>
-
- 
-
-<div class="video-card" id="videoCard">
-
-  <video id="cardVideo" poster="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/Screenshot-2026-12-07-090031.png" playsinline preload="metadata">
-
-    <source src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/BCG_landing_page_optimized.mp4" type="video/mp4">
-
-  </video>
-
- 
-
-  <div class="video-overlay" id="videoOverlay">
-
-    <button class="play-btn" aria-label="Play video">
-
-      <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-
-    </button>
-
-    <span class="watch-cta">▶ Click here to watch</span>
-
-  </div>
-
-</div>
-
- 
-
-<script>
-
-  (function () {
-
-    var video = document.getElementById('cardVideo');
-
-    var overlay = document.getElementById('videoOverlay');
-
-    overlay.addEventListener('click', function () {
-
-      video.play().then(function () {
-
-        video.controls = true;
-
-        overlay.classList.add('hidden');
-
-      }).catch(function (e) { alert('Video could not play: ' + e.message); });
-
-    });
-
-    video.addEventListener('ended', function () {
-
-      video.controls = false;
-
-      overlay.classList.remove('hidden');
-
-    });
-
-  })();
-
-</script>
-
-      <p style="font-size:20px; line-height:1.7; margin:0 0 18px 0;">
-
+      <style>
+        .video-card {
+          width: 100vw !important;
+          max-width: none !important;
+          position: relative;
+          left: 50%;
+          margin-left: -50vw !important;
+          margin-right: 0 !important;
+          aspect-ratio: 1 / 1;
+          overflow: hidden;
+          background: #000;
+          cursor: pointer;
+          box-sizing: border-box;
+        }
+        .video-card video {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
+        .video-overlay {
+          position: absolute;
+          inset: 0;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 22px;
+          background: linear-gradient(to bottom, rgba(0,0,0,.25), rgba(0,0,0,.6));
+          transition: opacity .3s ease, visibility .3s ease;
+        }
+        .video-overlay.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+        .play-btn {
+          position: relative;
+          width: 92px; height: 92px;
+          border: 0; border-radius: 50%;
+          background: #ff2d2d; color: #fff;
+          display: flex; align-items: center; justify-content: center;
+          padding-left: 6px;
+          cursor: pointer;
+          box-shadow: 0 8px 24px rgba(255,45,45,.5);
+        }
+        .play-btn::before, .play-btn::after {
+          content: "";
+          position: absolute; inset: 0;
+          border-radius: 50%;
+          border: 3px solid rgba(255,45,45,.7);
+          animation: pulse 2s ease-out infinite;
+        }
+        .play-btn::after { animation-delay: 1s; }
+        @keyframes pulse {
+          0%   { transform: scale(1);   opacity: .9; }
+          100% { transform: scale(1.9); opacity: 0; }
+        }
+        .watch-cta {
+          background: #fff; color: #111;
+          font: 700 16px/1 system-ui, Arial, sans-serif;
+          text-transform: uppercase;
+          padding: 14px 26px;
+          border-radius: 999px;
+          animation: bob 1.8s ease-in-out infinite;
+        }
+        @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+      </style>
+
+      <div class="video-card" id="videoCard">
+        <video id="cardVideo" poster="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/Screenshot-2026-12-07-090031.png" playsinline preload="metadata">
+          <source src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/BCG_landing_page_optimized.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay" id="videoOverlay">
+          <button type="button" class="play-btn" aria-label="Play video">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <span class="watch-cta">▶ Click here to watch</span>
+        </div>
+      </div>
+
+      <script>
+        (function () {
+          var video = document.getElementById('cardVideo');
+          var overlay = document.getElementById('videoOverlay');
+          overlay.addEventListener('click', function () {
+            video.play().then(function () {
+              video.controls = true;
+              overlay.classList.add('hidden');
+            }).catch(function (e) { alert('Video could not play: ' + e.message); });
+          });
+          video.addEventListener('ended', function () {
+            video.controls = false;
+            overlay.classList.remove('hidden');
+          });
+        })();
+      </script>
+
+      <p style="font-size:20px; line-height:1.7; margin:24px 0 18px 0;">
         Even if you have tried drugs, diet, exercise, and everything in between and your sugar still won't settle…
-
         <span style="color:#2e7d32; font-weight:800; text-decoration:underline;">this will.</span>
-
       </p>
-
- 
 
       <p style="font-size:18px; line-height:1.75; margin:0 0 12px 0;">
-
         <strong style="color:#0D3B66;">High blood sugar has quietly stolen too much from too many Nigerian families.</strong><br>
-
         Many of us have watched a parent lose their sight, or a relative lose a leg due to complication and amputation, after years of
-
         <span style="color:#2E7D32; font-weight:700; text-decoration:underline;">medication that only managed the sickness and not the root</span>.
-
       </p>
-
- 
 
       <div style="font-size:17px; line-height:1.75; margin:16px 0 18px 0;">
-
         <div style="margin:6px 0;">If you are <span style="color:#0D3B66; font-weight:700; text-decoration:underline;">tired of testing your sugar every day</span> and holding your breath…</div>
-
         <div style="margin:6px 0;">If you are <span style="color:#0D3B66; font-weight:700;">afraid of what the next hospital visit will reveal</span>…</div>
-
-        <div style="margin:6px 0;">If you are tired of  <span style="color:#0D3B66; font-weight:700;">spending heavily on hospital bills monthly</span>…</div>
-
+        <div style="margin:6px 0;">If you are tired of <span style="color:#0D3B66; font-weight:700;">spending heavily on hospital bills monthly</span>…</div>
       </div>
-
- 
 
       <p style="font-size:18px; line-height:1.75; margin:0 0 18px 0;">
-
         <u style="text-decoration-thickness:2px;">Please watch and pay close attention</u> to
-
         <strong style="color:#0D3B66;">Mrs&nbsp;Miriam's</strong>
-
         <span style="color:#2E7D32; font-weight:800;">Freedom&nbsp;&nbsp;Story!!</span>
-
       </p>
 
- 
-
-     <div class="video-card" id="videoCard2">
-
-  <video id="cardVideo2" poster="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-9.13.42-AM.jpeg" playsinline preload="metadata">
-
-    <source src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/06/BCG-video.mp4" type="video/mp4">
-
-  </video>
-
- 
-
-  <div class="video-overlay" id="videoOverlay2">
-
-    <button class="play-btn" aria-label="Play video">
-
-      <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
-
-    </button>
-
-    <span class="watch-cta">▶ Click here to watch</span>
-
-  </div>
-
-</div>
-
- 
-
-<script>
-
-  (function () {
-
-    var video = document.getElementById('cardVideo2');
-
-    var overlay = document.getElementById('videoOverlay2');
-
-    overlay.addEventListener('click', function () {
-
-      video.play().then(function () {
-
-        video.controls = true;
-
-        overlay.classList.add('hidden');
-
-      }).catch(function (e) { alert('Video could not play: ' + e.message); });
-
-    });
-
-    video.addEventListener('ended', function () {
-
-      video.controls = false;
-
-      overlay.classList.remove('hidden');
-
-    });
-
-  })();
-
-</script>
-
+      <div class="video-card" id="videoCard2">
+        <video id="cardVideo2" poster="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-9.13.42-AM.jpeg" playsinline preload="metadata">
+          <source src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/06/BCG-video.mp4" type="video/mp4">
+        </video>
+        <div class="video-overlay" id="videoOverlay2">
+          <button type="button" class="play-btn" aria-label="Play video">
+            <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <span class="watch-cta">▶ Click here to watch</span>
+        </div>
       </div>
 
- 
+      <script>
+        (function () {
+          var video = document.getElementById('cardVideo2');
+          var overlay = document.getElementById('videoOverlay2');
+          overlay.addEventListener('click', function () {
+            video.play().then(function () {
+              video.controls = true;
+              overlay.classList.add('hidden');
+            }).catch(function (e) { alert('Video could not play: ' + e.message); });
+          });
+          video.addEventListener('ended', function () {
+            video.controls = false;
+            overlay.classList.remove('hidden');
+          });
+        })();
+      </script>
 
       <div style="text-align:center; margin-top:30px;">
-
-        <button onclick="toggleOrderForm()" style="
-
+        <button type="button" onclick="goToPackages()" style="
         background:linear-gradient(90deg,#0D3B66,#0B2447);color:#fff;font-size:18px;font-weight:700;
-
         padding:16px 34px;border:none;border-radius:50px;cursor:pointer;transition:all .3s ease;
-
         box-shadow:0 6px 18px rgba(0,0,0,0.15);
-
         " onmouseover="this.style.transform='scale(1.04)';" onmouseout="this.style.transform='scale(1)';">
-
           🛒 Order Now – Pay on Delivery
-
         </button>
-
       </div>
-
- 
-
     </div>
-
   </section>
-
- 
-
- 
 
   <!-- MOVING NOTICE -->
-
   <div style="background:#fff7de; border-bottom:1px solid #f0e2b6; padding:0; overflow:hidden;">
-
     <marquee behavior="scroll" direction="left" scrollamount="7" style="padding:10px 0; font-size:14px; font-weight:700; color:#0D3B66;">
-
       Pay only on delivery. 🚚 Enjoy free delivery. ✅ Get a full refund if you're not satisfied with the results.
-
     </marquee>
-
   </div>
 
-<!-- ============ WHATSAPP TESTIMONIALS (in-panel) ============ -->
+  <!-- ============ WHATSAPP TESTIMONIALS (in-panel) ============ -->
+  <section style="background:#f2f7fb; color:#222; padding:40px 16px;">
+    <div style="margin:0 auto; font-family:'Roboto', Arial, sans-serif;">
+      <h2 style="text-align:center; font-size:22px; font-weight:900; margin-bottom:8px; color:#0D3B66;">
+        TESTIMONIALS FROM PEOPLE WHO USED BCG-35
+      </h2>
+      <p style="text-align:center; font-size:14px; margin-bottom:24px; color:#444;">
+        Real testimonials from Nigerians who finally got healed
+        <strong style="color:#0D3B66;">of High Blood Sugar</strong> with BCG-35.
+      </p>
 
-    <section style="background:#f2f7fb; color:#222; padding:40px 16px;">
-
-      <div style="margin:0 auto; font-family:'Roboto', Arial, sans-serif;">
-
-        <h2 style="text-align:center; font-size:22px; font-weight:900; margin-bottom:8px; color:#0D3B66;">
-
-          TESTIMONIALS FROM PEOPLE WHO USED BCG-35
-
-        </h2>
-
-        <p style="text-align:center; font-size:14px; margin-bottom:24px; color:#444;">
-
-          Real testimonials from Nigerians who finally got healed
-
-          <strong style="color:#0D3B66;">of High Blood Sugar</strong> with BCG-35.
-
-        </p>
-
-<div class="pic-card">
-
-  <img src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-9.17.27-AM.jpeg" alt="Description">
-
-</div>
-
- 
-
-<style>
-
-  .pic-card {
-
-    width: 100%;
-
-    aspect-ratio: 1 / 1;
-
-    overflow: hidden;
-
-    border-radius: 12px; /* set to 0 for sharp corners */
-
-  }
-
-  .pic-card img {
-
-    width: 100%;
-
-    height: 100%;
-
-    object-fit: cover;   /* fills the square without stretching */
-
-    display: block;
-
-  }
-
-</style>
-
-        <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:16px;">
-
- 
-
-          <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
-               onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
-            <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-11.07.35-AM.jpeg" alt="Mrs Adaeze testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
-
-            <p style="font-size:14px; color:#333; line-height:1.6;">
-
-              <strong>Mrs. Esther Akingbile</strong> was tired of pricking her finger every morning and dreading the number.
-
-              Our <strong style="color:#0D3B66;">team walked her through everything patiently</strong> —
-
-              now she has no traces of diabetes. 🙌
-
-            </p>
-
-          </div>
-
- 
-
-         
-
- 
-
-          <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
-               onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
-            <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-11.16.35-AM.jpeg" alt="Mr Patrick testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
-
-            <p style="font-size:14px; color:#333; line-height:1.6;">
-
-              <strong>Mrs. Chineye</strong> has been on BCG-35 for a few weeks —
-
-              she saw results before even finishing 1 bottle.
-
-            </p>
-
-          </div>
-
-          
-
- 
-
-          <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
-               onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
-            <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-07-27-at-6.56.49-AM.jpeg" alt="Wound healing testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
-
-            <p style="font-size:14px; color:#333; line-height:1.6;">
-
-              <strong>Testimony from someone who bought for his relatives</strong>
-
-            </p>
-
-          </div>
-
- 
-
-        </div>
-
+      <div class="pic-card">
+        <img src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-07-at-9.17.27-AM.jpeg" alt="Description">
       </div>
 
-    </section>
+      <style>
+        .pic-card {
+          width: 100%;
+          aspect-ratio: 1 / 1;
+          overflow: hidden;
+          border-radius: 12px;
+        }
+        .pic-card img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          display: block;
+        }
+      </style>
 
-  </div>
+      <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:16px;margin-top:20px;">
+        <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
+             onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
+          <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-11.07.35-AM.jpeg" alt="Mrs Adaeze testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
+          <p style="font-size:14px; color:#333; line-height:1.6;">
+            <strong>Mrs. Esther Akingbile</strong> was tired of pricking her finger every morning and dreading the number.
+            Our <strong style="color:#0D3B66;">team walked her through everything patiently</strong> —
+            now she has no traces of diabetes. 🙌
+          </p>
+        </div>
 
- 
+        <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
+             onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
+          <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-11.16.35-AM.jpeg" alt="Mr Patrick testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
+          <p style="font-size:14px; color:#333; line-height:1.6;">
+            <strong>Mrs. Chineye</strong> has been on BCG-35 for a few weeks —
+            she saw results before even finishing 1 bottle.
+          </p>
+        </div>
+
+        <div style="flex:1 1 220px;background:#fff;border-radius:16px;padding:14px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
+             onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
+          <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-07-27-at-6.56.49-AM.jpeg" alt="Wound healing testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:12px;">
+          <p style="font-size:14px; color:#333; line-height:1.6;">
+            <strong>Testimony from someone who bought for his relatives</strong>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- ============ WHATSAPP TESTIMONIALS SECTION (full) ============ -->
-
   <section style="background:#f2f7fb; color:#222; padding:80px 20px;">
-
     <div style="max-width:1100px; margin:0 auto; font-family:'Roboto', Arial, sans-serif;">
-
- 
-
-     
-
- 
-
       <div style="display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:24px;">
-
- 
-
         <div style="flex:1 1 240px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
              onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
           <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-3.45.51-AM.jpeg" alt="Mrs Adaeze testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:14px;">
-
           <p style="font-size:15px; color:#333; line-height:1.6;">
-
             <strong>Mr Johnson's</strong>
-
-        <strong style="color:#0D3B66;">testimony about BCG-35</strong>
-
+            <strong style="color:#0D3B66;">testimony about BCG-35</strong>
           </p>
-
         </div>
 
- 
-
-        
-
         <div style="flex:1 1 240px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
              onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
           <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-4.23.04-AM.jpeg" alt="Mr Patrick testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:14px;">
-
           <p style="font-size:15px; color:#333; line-height:1.6;">
-
             <strong>Her husband doubted the product at first,</strong> now he needs one.
-
           </p>
-
         </div>
-
- 
 
         <div style="flex:1 1 240px;background:#fff;border-radius:16px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.08);text-align:center;transition:transform .3s ease;"
-
              onmouseover="this.style.transform='translateY(-5px)';" onmouseout="this.style.transform='translateY(0)';">
-
           <img decoding="async" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/08/WhatsApp-Image-2026-08-03-at-12.46.26-PM.jpeg" alt="Wound healing testimonial" style="width:100%; max-width:250px; height:auto; border-radius:12px; margin-bottom:14px;">
-
           <p style="font-size:15px; color:#333; line-height:1.6;">
-
             <strong>A 2 month wound</strong> that used to take forever to close now heals in 3 weeks after using BCG-35, she says.<br>
-
             <span style="color:#0D3B66; font-weight:700;">Game Over</span> for slow healing — she feels like herself again! 💪
-
           </p>
-
         </div>
-
- 
-
       </div>
 
- 
-
       <div style="text-align:center; margin-top:30px;">
-
-        <button onclick="toggleOrderForm()" style="
-
+        <button type="button" onclick="goToPackages()" style="
         background:linear-gradient(90deg,#0D3B66,#0B2447);color:#fff;font-size:18px;font-weight:700;
-
         padding:16px 34px;border:none;border-radius:50px;cursor:pointer;transition:all .3s ease;
-
         box-shadow:0 6px 18px rgba(0,0,0,0.15);
-
         " onmouseover="this.style.transform='scale(1.04)';" onmouseout="this.style.transform='scale(1)';">
-
           🛒 I want these same results
-
         </button>
+      </div>
+    </div>
+  </section>
 
+  <!-- ============ PACKAGES SECTION ============ -->
+  <style>
+    .bcg-section{background:#c9e6ea;padding:50px 16px 60px;font-family:'Montserrat',Arial,sans-serif;box-sizing:border-box}
+    .bcg-section *{box-sizing:border-box}
+    .bcg-title{text-align:center;color:#b30000;font-weight:800;font-size:clamp(24px,4vw,34px);margin:0 0 50px;text-transform:uppercase;font-family:'Poppins',sans-serif}
+    .bcg-grid{display:flex;justify-content:center;align-items:flex-start;gap:28px;flex-wrap:wrap;max-width:1100px;margin:0 auto}
+    .bcg-card{position:relative;background:#fff;border:3px solid #0b2a4a;border-radius:14px;width:300px;padding:24px 20px 22px;box-shadow:0 8px 22px rgba(0,0,0,.25)}
+    .bcg-card.popular{margin-top:0}
+    .bcg-badge{position:absolute;top:-24px;left:50%;transform:translateX(-50%);background:#ffcc00;color:#222;font-family:'Poppins',sans-serif;font-weight:700;font-size:12px;line-height:1.1;text-align:center;padding:8px 18px;border-radius:30px;text-transform:uppercase}
+    .bcg-card h3{font-family:'Poppins',sans-serif;color:#1a1acc;text-align:center;font-size:21px;line-height:1.4;margin:6px 0 4px}
+    .bcg-card h4{font-family:'Poppins',sans-serif;color:#1a1acc;text-align:center;font-size:16px;margin:0 0 18px}
+    .bcg-img{width:100%;border-radius:6px;border:1px solid #ddd;display:block;margin-bottom:16px;object-fit:cover}
+    .bcg-list{list-style:none;padding:0;margin:0 0 8px}
+    .bcg-list li{font-size:16px;margin:8px 0;color:#222}
+    .bcg-tag{display:block;text-align:center;font-weight:700;font-size:15px;color:#c00000;margin:6px 0 10px}
+    .bcg-old{text-align:center;color:#888;text-decoration:line-through;font-size:14px;margin:10px 0 2px}
+    .bcg-price{text-align:center;color:#008000;font-weight:800;font-size:25px;line-height:1.3;margin:0 0 14px;text-transform:uppercase}
+    .bcg-btn{display:block;width:100%;background:#ad2415;color:#fff!important;text-align:center;font-weight:800;font-size:19px;line-height:1.3;padding:14px 10px;border-radius:8px;text-decoration:none!important;border-bottom:4px solid #111;transition:.2s;cursor:pointer}
+    .bcg-btn:hover{background:#8a170b;transform:translateY(-2px)}
+    .bcg-btn.dark{background:#8a1210}
+    .bcg-best{font-size:13.5px;font-style:italic;color:#222;margin:14px 0 0;line-height:1.5}
+    .bcg-best b{font-weight:700}
+    @media(max-width:700px){.bcg-card{width:100%;max-width:380px}.bcg-card.popular{margin-top:26px}}
+  </style>
+
+  <section class="bcg-section" id="packages">
+    <h2 class="bcg-title">Select Your BCG 35 Package</h2>
+
+    <div class="bcg-grid">
+
+      <!-- 1 MONTH -->
+      <div class="bcg-card">
+        <h3>The "Starter Balance" Pack</h3>
+        <h4>(1 Month Supply)</h4>
+        <img class="bcg-img" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-15-at-3.22.28-PM.jpeg" alt="1 Bottle of BCG 35">
+        <ul class="bcg-list">
+          <li>✅ 1 Bottle of BCG 35</li>
+          <li>✅ FREE Nationwide Delivery</li>
+          <li>✅ Payment on Delivery</li>
+        </ul>
+        <div class="bcg-old">Normal Price: ₦75,000</div>
+        <div class="bcg-price">Today's Price:<br>₦60,000</div>
+        <a class="bcg-btn" href="#order" data-package="1-bottle">Select This Package</a>
+        <p class="bcg-best"><b>Best For:</b> New users. Recommended if you want to try BCG 35 and see how your body responds.</p>
+      </div>
+
+      <!-- 3 MONTHS -->
+      <div class="bcg-card popular">
+        <div class="bcg-badge">🏆 Most<br>Popular</div>
+        <h3>The "Metabolic Reset" Pack</h3>
+        <h4>(3 Months Supply)</h4>
+        <img class="bcg-img" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-15-at-3.22.28-PM.jpeg" alt="3 Bottles of BCG 35">
+        <ul class="bcg-list">
+          <li>✅ 3 Bottles of BCG 35</li>
+          <li><span class="bcg-tag">🔥 MOST POPULAR — Save More!</span></li>
+          <li>✅ FREE Nationwide Delivery</li>
+          <li>✅ Payment on Delivery</li>
+        </ul>
+        <div class="bcg-old">Normal Price: ₦150,000</div>
+        <div class="bcg-price">Today's Price:<br>₦120,000</div>
+        <a class="bcg-btn dark" href="#order" data-package="3-bottles">Select This Package</a>
+        <p class="bcg-best"><b>Best For:</b> Consistent daily use. Recommended for people who want steady, ongoing support over 9–12 weeks.</p>
+      </div>
+
+      <!-- 6 MONTHS -->
+      <div class="bcg-card">
+        <h3>The "Advanced Support" Pack</h3>
+        <h4>(6 Months Supply)</h4>
+        <img class="bcg-img" src="https://dar.bigonhealth.xyz/wp-content/uploads/2026/06/WhatsApp-Image-2026-06-15-at-3.22.28-PM.jpeg" alt="6 Bottles of BCG 35">
+        <ul class="bcg-list">
+          <li>✅ 6 Bottles of BCG 35</li>
+          <li><span class="bcg-tag">💎 BEST VALUE — Biggest Savings</span></li>
+          <li>✅ FREE Nationwide Delivery</li>
+          <li>✅ Payment on Delivery</li>
+        </ul>
+        <div class="bcg-old">Normal Price: ₦335,000</div>
+        <div class="bcg-price">Today's Price:<br>₦240,000</div>
+        <a class="bcg-btn" href="#order" data-package="6-bottles">Select This Package</a>
+        <p class="bcg-best"><b>Best For:</b> Long-term use. Ideal if you want a full 6-month supply at the biggest savings.</p>
       </div>
 
     </div>
-
   </section>
 
- 
+  <!-- Paste the rest of your "WHY BCG-35 SECTION" here (change any onclick="toggleOrderForm()" on buttons to onclick="goToPackages()") -->
 
- 
+  <script>
+    function goToPackages() {
+      var packagesEl = document.getElementById('packages');
+      if (packagesEl) {
+        packagesEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    }
 
-  <!-- ============ WHY BCG-35 SECTION ============ -->
+    function toggleOrderForm(forceOpen) {
+      var form = document.getElementById('order-form');
+      if (!form) return;
+      var isOpen = (form.style.right === '0px' || form.style.right === '0');
+      var shouldOpen = (typeof forceOpen === 'boolean') ? forceOpen : !isOpen;
+      form.style.right = shouldOpen ? '0px' : '-100%';
+    }
 
-  <section style="background:#ffffff; color:#333; padding:70px 20px;">
-
-    <div style="max-width:1000px; margin:0 auto; font-family:'Roboto', Arial, sans-serif; line-height:1.75;">
-
- 
-
-      <h2 style="text-align:center; font-size:30px; font-weight:900; margin-bottom:30px; color:#0D3B66;">
-
-        🌿 Why <span style="color:#2E7D32;">BCG-35</span> Is known to
-
-        "<span style="text-decoration:underline;">Completely Reverse</span>" Diabetes
-
-      </h2>
-
- 
-
-      <div style="text-align:center; margin-bottom:40px;">
-
-        <img decoding="async" src="https://dar.bigonhealth.xy
+    document.querySelectorAll('.bcg-btn[data-package]').forEach(function (btn) {
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var card = btn.closest('.bcg-card');
+        var title = card && card.querySelector('h3') ? card.querySelector('h3').textContent.trim() : '';
+        var sub = card && card.querySelector('h4') ? card.querySelector('h4').textContent.trim() : '';
+        var banner = document.getElementById('selected-package-banner');
+        if (banner && title) {
+          banner.textContent = 'Selected Package: ' + title + (sub ? ' ' + sub : '');
+          banner.style.display = 'block';
+        }
+        toggleOrderForm(true);
+      });
+    });
+  </script>
+</body>
+</html>
